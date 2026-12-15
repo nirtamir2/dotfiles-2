@@ -2,6 +2,7 @@
 cask "homerow"
 cask "zappy"
 cask "google-chrome"
+cask "localsend"
 cask "obsidian"
 cask "font-hack"
 cask "font-jetbrains-mono"
